@@ -1,0 +1,30 @@
+/* Feather Ledger page shell: warm parchment frame around the canvas stage. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  background: #2e1d12;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { position: relative; width: min(100vw, 177.78vh); }
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #f3e2b8;
+  box-shadow: 0 0 0 4px #1d1208, 0 18px 50px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+}
+#controls-hint {
+  position: absolute;
+  left: 0; right: 0; bottom: -1.7em;
+  margin: 0;
+  text-align: center;
+  color: #e8d5a8;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+#test-result { display: none; }
